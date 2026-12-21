@@ -1071,7 +1071,7 @@ osm-way-1262345247,,,,25.04617,55.10282,,,,,,OpenStreetMap,https://www.openstree
 osm-way-1262345248,,,,25.04575,55.10240,,,,,,OpenStreetMap,https://www.openstreetmap.org/way/1262345248,exact,2026-12-16
 osm-way-1325601831,,,,42.92969,10.54476,,,,,,OpenStreetMap,https://www.openstreetmap.org/way/1325601831,exact,2026-12-16
 osm-way-13528579,,,,30.52686,49.08683,,,,,,OpenStreetMap,https://www.openstreetmap.org/way/13528579,exact,2026-12-16
-osm-way-232867076,,,,31.63675,34.52680,,,,,,OpenStreetMap,https://www.openstreetmap.org/way/232867076,exact,2026-12-19
+osm-way-232867076,,,,31.63678,34.52671,,,,,,OpenStreetMap,https://www.openstreetmap.org/way/232867076,exact,2026-12-21
 osm-way-327223292,,,,25.06570,55.12128,,,,,,OpenStreetMap,https://www.openstreetmap.org/way/327223292,exact,2026-12-19
 osm-way-327223325,,,,25.06595,55.12153,,,,,,OpenStreetMap,https://www.openstreetmap.org/way/327223325,exact,2026-12-19
 osm-way-327223329,,,,25.06621,55.12179,,,,,,OpenStreetMap,https://www.openstreetmap.org/way/327223329,exact,2026-12-19
@@ -1088,12 +1088,11 @@ osm-way-549122778,,,,-7.00714,52.73103,,,,,,OpenStreetMap,https://www.openstreet
 osm-way-554747375,,,,39.80359,-0.16485,,,,,,OpenStreetMap,https://www.openstreetmap.org/way/554747375,exact,2026-12-16
 osm-way-554878584,,,,35.31557,-2.94665,,,,,Cadagua,OpenStreetMap,https://www.openstreetmap.org/way/554878584,exact,2026-12-16
 osm-way-555199319,,,,28.50855,48.45782,,,,,,OpenStreetMap,https://www.openstreetmap.org/way/555199319,exact,2026-12-16
-osm-way-583164775,,,,44.51225,14.30977,,,,,,OpenStreetMap,https://www.openstreetmap.org/way/583164775,exact,2026-12-16
 osm-way-614569862,,,,10.39103,-61.47633,,,,,,OpenStreetMap,https://www.openstreetmap.org/way/614569862,exact,2026-12-16
 osm-way-263941501,Adelaide Desalination Plant,,,-35.09615,138.48442,,,,,,OpenStreetMap,https://www.openstreetmap.org/way/263941501,exact,2026-12-16
 osm-way-409831704,B-1126,,,69.34274,-51.00239,,,,,,OpenStreetMap,https://www.openstreetmap.org/way/409831704,exact,2026-12-16
 osm-way-1190202660,Bräckvattenverket Södra Gotland,,,57.21434,18.16505,,,,,,OpenStreetMap,https://www.openstreetmap.org/way/1190202660,exact,2026-12-16
-osm-way-1461960038,City of Groton Filtration Plant,Groton,,41.35010,-72.03793,,,,,Groton Utilities,OpenStreetMap,https://www.openstreetmap.org/way/1461960038,exact,2026-12-16
+osm-way-1459143319,City of Groton Filtration Plant,Groton,,41.36180,-72.03613,,,,,Groton Utilities,OpenStreetMap,https://www.openstreetmap.org/way/1459143319,exact,2026-12-21
 osm-way-908019484,"Claude ""Bud"" Lewis Carlsbad Desalination Plant",,,33.13887,-117.33527,,,,,,OpenStreetMap,https://www.openstreetmap.org/way/908019484,exact,2026-12-19
 osm-way-737362631,Desaladora Aguas Antofagasta,,,-23.54215,-70.39944,,,,,Aguas Antofagasta,OpenStreetMap,https://www.openstreetmap.org/way/737362631,exact,2026-12-16
 osm-way-1391125162,Desaladora de Eivissa,Eivissa,,38.91948,1.43476,,,,,,OpenStreetMap,https://www.openstreetmap.org/way/1391125162,exact,2026-12-16
@@ -1112,9 +1111,9 @@ osm-way-1393231433,desalinizadora de Santa Eulalia,,,38.99463,1.54664,,,,,,OpenS
 osm-relation-17618781,Desalinizadora de Valdelentisco,,,37.58183,-1.22064,,,,,,OpenStreetMap,https://www.openstreetmap.org/relation/17618781,exact,2026-12-16
 osm-way-1221985416,Desalinizadora Mantoverde,,,-26.54023,-70.69563,,,,,Capstone Copper S.A.,OpenStreetMap,https://www.openstreetmap.org/way/1221985416,exact,2026-12-16
 osm-way-712271204,Desalinizator,Unije,,44.63498,14.24914,,,,,,OpenStreetMap,https://www.openstreetmap.org/way/712271204,exact,2026-12-16
-osm-way-207379414,Dessalinitzadora del Llobregat,,,41.30700,2.13275,,,,,Ens d'Abastament d'Aigua Ter-Llobregat,OpenStreetMap,https://www.openstreetmap.org/way/207379414,exact,2026-12-16
 emodnet-desalination.2859,El Cautivo WWTP - Renovation,Níjar,Spain,36.89048,-2.12615,,,Wastewater,Operational,Agencia Andaluza del Agua,EMODnet Human Activities,https://emodnet.ec.europa.eu/geonetwork/srv/api/records/18d9daa1-eee4-4380-a2d0-fd20e4b47081,municipality,2026-12-16
 osm-way-359245224,Erongo Desalination Plant,,,-22.37156,14.44197,,,,,,OpenStreetMap,https://www.openstreetmap.org/way/359245224,exact,2026-12-16
+osm-way-207379414,Estació Dessaladora del Prat,,,41.30700,2.13275,,,,,Ens d’Abastament d’Aigua Ter-Llobregat,OpenStreetMap,https://www.openstreetmap.org/way/207379414,exact,2026-12-21
 osm-way-761364477,Estación Desaladora de Agua de Mar de Frontera,,,27.77971,-18.01221,,,,,Elmasa;Canaragua;Cabildo El Hierro,OpenStreetMap,https://www.openstreetmap.org/way/761364477,exact,2026-12-16
 osm-way-745242398,Estación Desaladora de Agua de Mar de La Restinga,,,27.64012,-17.97835,,,,,,OpenStreetMap,https://www.openstreetmap.org/way/745242398,exact,2026-12-16
 osm-way-1319704010,Estación Desaladora de Agua de Mar El Cangrejo,,,27.81816,-17.89092,,,,,,OpenStreetMap,https://www.openstreetmap.org/way/1319704010,exact,2026-12-16
@@ -1125,17 +1124,16 @@ emodnet-desalination.257,Grand Belfort,Belfort,France,47.64692,6.84508,,,,Operat
 emodnet-desalination.110,Ieper,Ypres,Belgium,50.85431,2.86653,,Reverse osmosis,Wastewater,Operational,,EMODnet Human Activities,https://emodnet.ec.europa.eu/geonetwork/srv/api/records/18d9daa1-eee4-4380-a2d0-fd20e4b47081,municipality,2026-12-16
 osm-way-1391686342,Jubail 3A Independent Water Desalination Plant,,,26.88588,49.80597,,,,,Jazlah Water Desalination Company,OpenStreetMap,https://www.openstreetmap.org/way/1391686342,exact,2026-12-16
 osm-way-1391686340,Jubail 3B Independent Water Desalination Plant,,,26.88465,49.80978,,,,,ACCIONA,OpenStreetMap,https://www.openstreetmap.org/way/1391686340,exact,2026-12-16
-osm-relation-21429778,Kay Bailey Hutchison Desalination Plant,El Paso,,31.80529,-106.32785,,,,,El Paso Water Utilities,OpenStreetMap,https://www.openstreetmap.org/relation/21429778,exact,2026-12-19
+osm-way-619281079,Kay Bailey Hutchison Desalination Plant,El Paso,,31.80529,-106.32785,,,,,El Paso Water Utilities,OpenStreetMap,https://www.openstreetmap.org/way/619281079,exact,2026-12-21
 ga-Desalination_Plants:NationalMajorDesalinationPlants-3,Kurnell Desalination Plant,Kurnell,Australia,-34.02410,151.20561,,Reverse osmosis,,,Veolia Water Aust Pty Ltd,Geoscience Australia,https://ecat.ga.gov.au/geonetwork/srv/api/records/2bc566d4-a3c3-b77e-e053-12a3070a8226,exact,2026-12-16
 emodnet-desalination.2855,La Granja de San Ildefonso WWTP - Upgrade,San Ildefonso,Spain,40.84990,-4.01795,,,Wastewater,Operational,Confederación Hidrográfica del Duero,EMODnet Human Activities,https://emodnet.ec.europa.eu/geonetwork/srv/api/records/18d9daa1-eee4-4380-a2d0-fd20e4b47081,municipality,2026-12-16
 osm-way-179428331,La Rosière Desalination Plant,,,49.17910,-2.23243,,,,,Jersey Water,OpenStreetMap,https://www.openstreetmap.org/way/179428331,exact,2026-12-16
 emodnet-desalination.633,Lommatzsch,Lommatzsch,Germany,51.20438,13.29434,,Reverse osmosis,Wastewater,Operational,Paques,EMODnet Human Activities,https://emodnet.ec.europa.eu/geonetwork/srv/api/records/18d9daa1-eee4-4380-a2d0-fd20e4b47081,municipality,2026-12-16
 emodnet-desalination.2027,Magnitogorsk,Magnitogorsk,Russia,53.41861,59.04722,,Reverse osmosis,Brackish water,Operational,Metallurgical Plant,EMODnet Human Activities,https://emodnet.ec.europa.eu/geonetwork/srv/api/records/18d9daa1-eee4-4380-a2d0-fd20e4b47081,municipality,2026-12-16
-osm-way-554919776,Nemmeli Seawater Desalination Plant,,,12.70343,80.22513,,,,,,OpenStreetMap,https://www.openstreetmap.org/way/554919776,exact,2026-12-19
+osm-way-554919776,Nemmeli Seawater Desalination Plant,,,12.70344,80.22513,,,,,,OpenStreetMap,https://www.openstreetmap.org/way/554919776,exact,2026-12-21
 osm-way-398384618,North Sound Sea Water Desalination Plant,,,18.48563,-64.38599,,,,,,OpenStreetMap,https://www.openstreetmap.org/way/398384618,exact,2026-12-16
 emodnet-desalination.1750,Oosterbierum,Oosterbierum,Netherlands,53.19669,5.53596,,Reverse osmosis,Wastewater,Operational,,EMODnet Human Activities,https://emodnet.ec.europa.eu/geonetwork/srv/api/records/18d9daa1-eee4-4380-a2d0-fd20e4b47081,municipality,2026-12-16
 ga-Desalination_Plants:NationalMajorDesalinationPlants-2,Perth Desalination Plant,Kwinana,Australia,-32.20347,115.77397,,Reverse osmosis,,,WA Water Corporation,OpenStreetMap; Geoscience Australia,https://www.openstreetmap.org/way/203845012; https://ecat.ga.gov.au/geonetwork/srv/api/records/2bc566d4-a3c3-b77e-e053-12a3070a8226,exact,2026-12-16
-osm-way-98366324,Perur Desalination Plant,,,12.71385,80.22841,,,,,,OpenStreetMap,https://www.openstreetmap.org/way/98366324,exact,2026-12-16
 osm-way-1054121449,Planta Desalado San Evaristo,,,24.91099,-110.70804,,,,,,OpenStreetMap,https://www.openstreetmap.org/way/1054121449,exact,2026-12-16
 osm-way-1302744949,Planta desaladora Aqualia,,,27.91726,-110.74285,,,,,,OpenStreetMap,https://www.openstreetmap.org/way/1302744949,exact,2026-12-16
 osm-way-1233274697,Planta Desaladora RO Central Térmica Angamos,,,-23.06541,-70.36887,,,,,Empresa Eléctrica Angamos S.A.,OpenStreetMap,https://www.openstreetmap.org/way/1233274697,exact,2026-12-16
@@ -1155,7 +1153,6 @@ osm-way-84258438,Sydney Desalination Plant,,,-34.02543,151.20453,,,,,,OpenStreet
 osm-way-1244230073,Taweelah Reverse Osmosis,,,24.75895,54.67616,,,,,,OpenStreetMap,https://www.openstreetmap.org/way/1244230073,exact,2026-12-19
 osm-way-646316450,Thames Gateway Water Treatment Works,,,51.51655,0.09189,,,,,Thames Water,OpenStreetMap,https://www.openstreetmap.org/way/646316450,exact,2026-12-16
 osm-way-1003321106,The Brackish Groundwater National Desalination Research Facility,,,32.88441,-105.97786,,,,,United States Bureau of Reclamation,OpenStreetMap,https://www.openstreetmap.org/way/1003321106,exact,2026-12-16
-osm-way-1225400413,Usine de Désallement des Mamelles,,,14.72201,-17.50184,,,,,,OpenStreetMap,https://www.openstreetmap.org/way/1225400413,exact,2026-12-16
 osm-way-680682030,Usine de Dessalement d'eau de Mer de Doraleh محطة تحلية مياه البحر في دوراليه,,,11.59380,43.06013,,,,,,OpenStreetMap,https://www.openstreetmap.org/way/680682030,exact,2026-12-16
 emodnet-desalination.1777,Vaassen,Vaassen,Netherlands,52.32563,5.95479,,Reverse osmosis,Wastewater,Operational,,EMODnet Human Activities,https://emodnet.ec.europa.eu/geonetwork/srv/api/records/18d9daa1-eee4-4380-a2d0-fd20e4b47081,municipality,2026-12-16
 ga-Desalination_Plants:NationalMajorDesalinationPlants-5,Victorian Desalination Plant,Wonthaggi,Australia,-38.58736,145.52564,,Reverse osmosis,,,AquaSure,OpenStreetMap; Geoscience Australia,https://www.openstreetmap.org/way/110355133; https://ecat.ga.gov.au/geonetwork/srv/api/records/2bc566d4-a3c3-b77e-e053-12a3070a8226,exact,2026-12-16
